@@ -1,0 +1,56 @@
+###GET
+
+GET http://localhost:8000
+
+###GET Todos
+GET http://localhost:8000/todos
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0OTMzMzc1LCJleHAiOjE3NjUwMTk3NzV9.kDPd7TQwt2BNi4xuatliCqnVyNkypXC1I6O9-SuswXc
+
+
+###POST
+
+
+###Register
+POST http://localhost:8000/auth/register
+Content-Type: application/json
+
+{
+  "username":"dsdsd@mail.ru",
+  "password":"12345"
+}
+
+###Login
+
+POST http://localhost:8000/auth/login
+Content-Type: application/json
+
+{
+  "username":"dsdsd@mail.ru",
+  "password":"12345"
+}
+
+
+### create todo
+POST http://localhost:8000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0OTMzMzc1LCJleHAiOjE3NjUwMTk3NzV9.kDPd7TQwt2BNi4xuatliCqnVyNkypXC1I6O9-SuswXc
+Content-Type: application/json
+
+{
+"task": "Finish this project"
+}
+
+###edit
+
+PUT http://localhost:8000/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0OTMzMzc1LCJleHAiOjE3NjUwMTk3NzV9.kDPd7TQwt2BNi4xuatliCqnVyNkypXC1I6O9-SuswXc
+Content-Type: application/json
+
+{
+  "completed": 1
+}
+
+
+### delete
+DELETE http://localhost:8000/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0OTMzMzc1LCJleHAiOjE3NjUwMTk3NzV9.kDPd7TQwt2BNi4xuatliCqnVyNkypXC1I6O9-SuswXc
+
